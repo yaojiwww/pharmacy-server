@@ -1,0 +1,6 @@
+target/
+output/
+.vscode/
+.git/
+docker-build.sh
+README.md
